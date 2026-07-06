@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Blue Bistro | Fine Dining & Luxury Lounge</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for professional typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">THE BLUE <span>BISTRO</span></div>
+        <ul class="nav-links">
+            <li><a href="#" class="nav-btn active" data-target="home">Home</a></li>
+            <li><a href="#" class="nav-btn" data-target="menu">Our Menu</a></li>
+            <li><a href="#" class="nav-btn" data-target="about">Our Story</a></li>
+            <li><a href="#" class="nav-btn" data-target="enquiry">Enquiries</a></li>
+        </ul>
+    </nav>
+
+    <!-- ================= HOME PAGE ================= -->
+    <main id="home" class="page-content active-page">
+        <section class="hero-section">
+            <div class="hero-overlay">
+                <h1>Culinary Excellence <br><span class="text-blue">Drenched in Blue</span></h1>
+                <p>Welcome to an extraordinary gastronomic journey where modern innovation meets classic flavor profiles.</p>
+                <button class="btn-primary legacy-btn" onclick="switchPage('menu')">Explore The Menu</button>
+            </div>
+        </section>
+
+        <section class="scroll-filler">
+            <h2>The Evening Experience</h2>
+            <p>Every night at The Blue Bistro is curated to be a performance. From the dim, low-profile ambient lighting to the meticulously selected jazz arrangements playing softly in the background, your evening is tailored for luxury. Our hosts greet you with signature blue-infused welcome elixirs before guiding you to your custom velvet booths.</p>
+            <p>We pride ourselves on an environment that breathes exclusivity. Whether you are here for an intimate anniversary dinner, a high-stakes corporate closing, or simply to indulge in culinary artistry, the atmosphere adapts to your purpose. Our space features localized acoustic balancing, ensuring your conversations remain entirely private while maintaining an energetic, sophisticated air.</p>
+        </section>
+
+        <section class="scroll-filler alt-bg">
+            <h2>Our Culinary Philosophy</h2>
+            <p>We believe food should do more than sustain; it should inspire. Our team sourcing network connects us directly with sustainable coastal fisheries and organic local farms. By bringing in ingredients daily, we ensure that every micro-green, premium cut, and delicate reduction sauce hits your palate at peak freshness.</p>
+            <p>Chef de Cuisine utilizes techniques ranging from traditional French slow-reduction to modern molecular gastronomy. This results in contrasting textures, rich flavor depths, and stunning visual plating that treats the ceramic dish as an open canvas. We don't shortcut excellence; our signature broths simmer for 48 hours, and our doughs cold-ferment for three days straight.</p>
+        </section>
+    </main>
+
+    <!-- ================= MENU PAGE ================= -->
+    <main id="menu" class="page-content">
+        <section class="page-header">
+            <h1>The Curated Menu</h1>
+            <p>A masterclass in modern fine dining. Scroll down to view all courses.</p>
+        </section>
+
+        <section class="menu-container">
+            <h2 class="menu-category-title">Appetizers & Starters</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <h3>Blue Ocean Carpaccio</h3>
+                    <p>Thinly sliced wild-caught bluefin tuna, drizzled with citrus yuzu, virgin olive oil, and topped with sea salt pearls.</p>
+                    <span class="price">$28</span>
+                </div>
+                <div class="menu-item">
+                    <h3>Truffle Forest Medley</h3>
+                    <p>Pan-seared wild chanterelle mushrooms in a rich, garlic-infused white wine cream reduction served over crispy brioche.</p>
+                    <span class="price">$24</span>
+                </div>
+            </div>
+
+            <h2 class="menu-category-title">Main Courses</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <h3>Glazed Sapphire Salmon</h3>
+                    <p>Crispy skin Atlantic salmon over a bed of forbidden black rice, finished with a subtle blueberry-balsamic reduction.</p>
+                    <span class="price">$42</span>
+                </div>
+                <div class="menu-item">
+                    <h3>The Reserve Tomahawk</h3>
+                    <p>Dry-aged prime beef steak rubbed with charcoal sea salt, charred heirloom tomatoes, and a velvet smooth bone marrow jus.</p>
+                    <span class="price">$85</span>
+                </div>
+                <div class="menu-item">
+                    <h3>Hand-Cut Indigo Gnocchi</h3>
+                    <p>Artisanal purple potato gnocchi tossed lightly in a creamy sage butter sauce, topped with roasted walnuts and pecorino romano.</p>
+                    <span class="price">$36</span>
+                </div>
+            </div>
+
+            <h2 class="menu-category-title">Desserts & Digestifs</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <h3>Midnight Velvet Fondant</h3>
+                    <p>Dark chocolate lava cake with a warm molten core, served alongside a house-made Madagascar vanilla bean gelato.</p>
+                    <span class="price">$18</span>
+                </div>
+                <div class="menu-item">
+                    <h3>The Cobalt Macaron Tier</h3>
+                    <p>Delicate French macaron shells filled with blackberry white chocolate ganache and earl grey tea infusions.</p>
+                    <span class="price">$16</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= ABOUT PAGE ================= -->
+    <main id="about" class="page-content">
+        <section class="page-header">
+            <h1>Our Story & Heritage</h1>
+            <p>Built on passion, refinement, and a dedication to absolute perfection.</p>
+        </section>
+
+        <section class="scroll-filler">
+            <h2>The Legacy (Since 2014)</h2>
+            <p>The Blue Bistro began as a visionary concept in a small underground kitchen. The goal was simple yet incredibly daring: to redefine how seafood and premium cuts interact with color psychology. Blue, a color traditionally rare in natural foods, was adopted as our visual compass—representing depth, calmness, and unparalleled royalty.</p>
+            <p>Over the past decade, we have expanded from a ten-seat experimental counter into an award-winning destination. Our kitchen has served international dignitaries, world-class athletes, and culinary critics alike, yet our core mission remains untouched: ensuring every guest leaves completely mesmerized by their dining experience.</p>
+        </section>
+
+        <section class="scroll-filler alt-bg">
+            <h2>Meet the Culinary Architects</h2>
+            <p>Our kitchen is steered by world-renowned culinary minds who have spent decades mastering their crafts across Paris, Tokyo, and New York. They bring a deeply collaborative approach to the table, challenging traditional ingredient pairings to create highly memorable taste sensations.</p>
+            <p>Every single week, our chefs hold private creative workshops inside our test kitchen to workshop new menu items. We look at texture profiles, thermal presentation, and aroma disbursement to guarantee that when a plate lands on your table, it interacts beautifully with all five of your human senses.</p>
+        </section>
+    </main>
+
+    <!-- ================= ENQUIRY PAGE ================= -->
+    <main id="enquiry" class="page-content">
+        <section class="page-header">
+            <h1>Make an Enquiry</h1>
+            <p>Planning a corporate gala, private dinner, or wedding reception? Let us make it legendary.</p>
+        </section>
+
+        <section class="enquiry-section">
+            <div class="form-wrapper">
+                <h2>Booking & General Questions</h2>
+                <p style="color: #aaa; margin-bottom: 2rem;">Fill out the form below, and our dedicated guest relations concierge will get back to you within 12 business hours.</p>
+                
+                <form id="enquiryForm">
+                    <div class="form-group">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName" placeholder="John Doe" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" placeholder="+1 (555) 000-0000">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="enquiryType">Enquiry Type</label>
+                        <select id="enquiryType">
+                            <option value="private-event">Private Event / Catering</option>
+                            <option value="table-reservation">VIP Table Reservation (10+ guests)</option>
+                            <option value="press">Press & Media Marketing</option>
+                            <option value="other">General Questions</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" rows="6" placeholder="Tell us about your event date, estimated guest count, and specific dietary or structural requests..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary form-submit-btn">Submit Secure Enquiry</button>
+                </form>
+                <div id="formSuccess" class="success-alert">Thank you! Your enquiry has been received safely.</div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Component -->
+    <footer class="main-footer">
+        <p>&copy; 2026 The Blue Bistro. All Rights Reserved.</p>
+        <p style="font-size: 0.8rem; color: #555; margin-top: 0.5rem;">Designed with Elegance & Professionalism.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
